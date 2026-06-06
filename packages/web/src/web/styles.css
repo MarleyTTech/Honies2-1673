@@ -8,8 +8,8 @@
   --blush: #F2D4D0;
   --blush-deep: #E8B4A8;
   --nude: #F5EDE8;
-  --champagne: #C9A96E;
-  --champagne-light: #E8D5A3;
+  --champagne: #D4517A;
+  --champagne-light: #F2A7BE;
   --salon-black: #1A1A1A;
   --salon-white: #FEFCFB;
   --rose: #D4856A;
@@ -20,7 +20,7 @@
   --card-foreground: #1A1A1A;
   --popover: #FEFCFB;
   --popover-foreground: #1A1A1A;
-  --primary: #C9A96E;
+  --primary: #D4517A;
   --primary-foreground: #FEFCFB;
   --secondary: #F5EDE8;
   --secondary-foreground: #1A1A1A;
@@ -31,7 +31,7 @@
   --destructive: oklch(0.577 0.245 27.325);
   --border: #EAD9D4;
   --input: #EAD9D4;
-  --ring: #C9A96E;
+  --ring: #D4517A;
 }
 
 @theme inline {
@@ -151,7 +151,7 @@
 
 /* ── Gold CTA button ── */
 .btn-gold {
-  background: linear-gradient(135deg, #C9A96E 0%, #E8D5A3 50%, #C9A96E 100%);
+  background: linear-gradient(135deg, #D4517A 0%, #F2A7BE 50%, #D4517A 100%);
   background-size: 200% auto;
   color: #1A1A1A;
   font-family: 'Jost', sans-serif;
@@ -170,7 +170,7 @@
 .btn-gold:hover {
   background-position: right center;
   transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(201, 169, 110, 0.4);
+  box-shadow: 0 8px 30px rgba(212, 81, 122, 0.4);
 }
 
 /* ── Outline button ── */
@@ -224,13 +224,13 @@
 .gold-divider {
   width: 60px;
   height: 1px;
-  background: linear-gradient(90deg, transparent, #C9A96E, transparent);
+  background: linear-gradient(90deg, transparent, #D4517A, transparent);
   margin: 0 auto;
 }
 .gold-divider-left {
   width: 60px;
   height: 1px;
-  background: linear-gradient(90deg, #C9A96E, transparent);
+  background: linear-gradient(90deg, #D4517A, transparent);
 }
 
 /* ── Section label ── */

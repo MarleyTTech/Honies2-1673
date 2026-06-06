@@ -57,7 +57,7 @@ function Nav() {
             className="text-xs tracking-[0.25em] uppercase"
             style={{
               fontFamily: "'Jost', sans-serif",
-              color: scrolled ? "#C9A96E" : "#E8D5A3",
+              color: scrolled ? "#D4517A" : "#F2A7BE",
               transition: "color 0.3s ease",
             }}
           >
@@ -76,7 +76,7 @@ function Nav() {
                 fontFamily: "'Jost', sans-serif",
                 color: scrolled ? "#1A1A1A" : "rgba(255,255,255,0.9)",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#C9A96E")}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "#D4517A")}
               onMouseLeave={(e) =>
                 (e.currentTarget.style.color = scrolled ? "#1A1A1A" : "rgba(255,255,255,0.9)")
               }
@@ -111,7 +111,7 @@ function Nav() {
               <a
                 key={l}
                 href={`#${l.toLowerCase()}`}
-                className="text-sm tracking-[0.15em] uppercase font-medium text-[#1A1A1A] hover:text-[#C9A96E] transition-colors"
+                className="text-sm tracking-[0.15em] uppercase font-medium text-[#1A1A1A] hover:text-[#D4517A] transition-colors"
                 style={{ fontFamily: "'Jost', sans-serif" }}
                 onClick={() => setMenuOpen(false)}
               >
@@ -146,7 +146,7 @@ function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full">
         <div className="max-w-xl">
           <p
-            className="section-label text-[#E8D5A3] mb-4 animate-fade-in anim-delay-100"
+            className="section-label text-[#F2A7BE] mb-4 animate-fade-in anim-delay-100"
           >
             ✦ Beauty · Tanning · Hair · Nails
           </p>
@@ -189,7 +189,7 @@ function Hero() {
             { icon: <Heart size={16} />, text: "Hundreds of Happy Clients" },
           ].map((b, i) => (
             <div key={i} className="flex items-center gap-3">
-              <span style={{ color: "#C9A96E" }}>{b.icon}</span>
+              <span style={{ color: "#D4517A" }}>{b.icon}</span>
               <span
                 className="text-xs tracking-wide"
                 style={{ fontFamily: "'Jost', sans-serif", color: "#1A1A1A" }}
@@ -264,7 +264,7 @@ function Services() {
             style={{ fontFamily: "'Playfair Display', serif", color: "#1A1A1A" }}
           >
             Everything You Need,{" "}
-            <em style={{ color: "#C9A96E" }}>One Beautiful Space</em>
+            <em style={{ color: "#D4517A" }}>One Beautiful Space</em>
           </h2>
           <p
             className="text-[#8a7a75] max-w-xl mx-auto text-base"
@@ -295,7 +295,7 @@ function Services() {
                   <span
                     className="absolute top-3 left-3 text-[10px] tracking-[0.2em] uppercase px-3 py-1"
                     style={{
-                      background: "#C9A96E",
+                      background: "#D4517A",
                       color: "white",
                       fontFamily: "'Jost', sans-serif",
                     }}
@@ -325,7 +325,7 @@ function Services() {
                 <a
                   href="tel:01268583818"
                   className="inline-block mt-4 text-xs tracking-[0.2em] uppercase font-medium"
-                  style={{ color: "#C9A96E", fontFamily: "'Jost', sans-serif" }}
+                  style={{ color: "#D4517A", fontFamily: "'Jost', sans-serif" }}
                 >
                   Book Now →
                 </a>
@@ -350,7 +350,7 @@ function About() {
         {/* Image */}
         <div className="relative reveal-left">
           <div
-            className="absolute -top-6 -left-6 w-full h-full border border-[#C9A96E]/30"
+            className="absolute -top-6 -left-6 w-full h-full border border-[#D4517A]/30"
             style={{ zIndex: 0 }}
           />
           <img
@@ -365,7 +365,7 @@ function About() {
           >
             <p
               className="text-3xl font-bold"
-              style={{ fontFamily: "'Playfair Display', serif", color: "#C9A96E" }}
+              style={{ fontFamily: "'Playfair Display', serif", color: "#D4517A" }}
             >
               100%
             </p>
@@ -387,7 +387,7 @@ function About() {
             style={{ fontFamily: "'Playfair Display', serif", color: "#1A1A1A" }}
           >
             Beauty Begins at{" "}
-            <em style={{ color: "#C9A96E" }}>Honies</em>
+            <em style={{ color: "#D4517A" }}>Honies</em>
           </h2>
           <p
             className="text-base leading-relaxed mb-6"
@@ -417,7 +417,7 @@ function About() {
               <div key={s.label}>
                 <p
                   className="text-2xl font-semibold"
-                  style={{ fontFamily: "'Playfair Display', serif", color: "#C9A96E" }}
+                  style={{ fontFamily: "'Playfair Display', serif", color: "#D4517A" }}
                 >
                   {s.num}
                 </p>
@@ -477,13 +477,13 @@ function WhyUs() {
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16 reveal">
-          <p className="section-label text-[#E8D5A3] mb-4">Why Honies</p>
+          <p className="section-label text-[#F2A7BE] mb-4">Why Honies</p>
           <div className="gold-divider mb-6" />
           <h2
             className="text-4xl md:text-5xl text-white"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
-            The Honies <em style={{ color: "#C9A96E" }}>Difference</em>
+            The Honies <em style={{ color: "#D4517A" }}>Difference</em>
           </h2>
         </div>
 
@@ -496,7 +496,7 @@ function WhyUs() {
             >
               <div
                 className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5"
-                style={{ border: "1px solid rgba(201,169,110,0.3)", color: "#C9A96E" }}
+                style={{ border: "1px solid rgba(212, 81, 122, 0.3)", color: "#D4517A" }}
               >
                 {r.icon}
               </div>
@@ -575,7 +575,7 @@ function Testimonials() {
             className="text-4xl md:text-5xl"
             style={{ fontFamily: "'Playfair Display', serif", color: "#1A1A1A" }}
           >
-            What Our Clients <em style={{ color: "#C9A96E" }}>Say</em>
+            What Our Clients <em style={{ color: "#D4517A" }}>Say</em>
           </h2>
         </div>
 
@@ -589,7 +589,7 @@ function Testimonials() {
               {/* Stars */}
               <div className="flex gap-1 mb-4">
                 {Array(5).fill(0).map((_, j) => (
-                  <Star key={j} size={14} fill="#C9A96E" stroke="none" />
+                  <Star key={j} size={14} fill="#D4517A" stroke="none" />
                 ))}
               </div>
               {/* Quote */}
@@ -624,7 +624,7 @@ function Testimonials() {
                   className="text-xs tracking-[0.1em] uppercase px-3 py-1"
                   style={{
                     background: "var(--blush)",
-                    color: "#C9A96E",
+                    color: "#D4517A",
                     fontFamily: "'Jost', sans-serif",
                   }}
                 >
@@ -667,7 +667,7 @@ function Gallery() {
             className="text-4xl md:text-5xl"
             style={{ fontFamily: "'Playfair Display', serif", color: "#1A1A1A" }}
           >
-            Beauty in Every <em style={{ color: "#C9A96E" }}>Detail</em>
+            Beauty in Every <em style={{ color: "#D4517A" }}>Detail</em>
           </h2>
           <p
             className="text-[#8a7a75] mt-4 max-w-md mx-auto text-sm"
@@ -725,13 +725,13 @@ function Instagram_() {
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-12 reveal">
-          <p className="section-label text-[#E8D5A3] mb-4">Follow the Journey</p>
+          <p className="section-label text-[#F2A7BE] mb-4">Follow the Journey</p>
           <div className="gold-divider mb-6" />
           <h2
             className="text-4xl md:text-5xl text-white mb-4"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
-            Tag Us & <em style={{ color: "#C9A96E" }}>Get Featured</em>
+            Tag Us & <em style={{ color: "#D4517A" }}>Get Featured</em>
           </h2>
           <p
             className="text-white/50 text-sm"
@@ -744,7 +744,7 @@ function Instagram_() {
               href="https://instagram.com/honies_essex"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-sm hover:text-[#C9A96E] transition-colors"
+              className="flex items-center gap-2 text-sm hover:text-[#D4517A] transition-colors"
               style={{ color: "rgba(255,255,255,0.7)", fontFamily: "'Jost', sans-serif" }}
             >
               <Instagram size={18} />
@@ -754,7 +754,7 @@ function Instagram_() {
               href="https://facebook.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-sm hover:text-[#C9A96E] transition-colors"
+              className="flex items-center gap-2 text-sm hover:text-[#D4517A] transition-colors"
               style={{ color: "rgba(255,255,255,0.7)", fontFamily: "'Jost', sans-serif" }}
             >
               <Facebook size={18} />
@@ -778,7 +778,7 @@ function Instagram_() {
                 alt={`Instagram post ${i + 1}`}
                 className="insta-img w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-[#C9A96E]/0 group-hover:bg-[#C9A96E]/20 transition-all duration-300 flex items-center justify-center">
+              <div className="absolute inset-0 bg-[#D4517A]/0 group-hover:bg-[#D4517A]/20 transition-all duration-300 flex items-center justify-center">
                 <Instagram size={20} color="white" className="opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
             </a>
@@ -802,13 +802,13 @@ function CTABanner() {
         <div className="absolute inset-0" style={{ background: "rgba(26,26,26,0.75)" }} />
       </div>
       <div className="relative z-10 max-w-3xl mx-auto px-6 text-center reveal">
-        <p className="section-label text-[#E8D5A3] mb-4">Ready?</p>
+        <p className="section-label text-[#F2A7BE] mb-4">Ready?</p>
         <div className="gold-divider mb-6" />
         <h2
           className="text-4xl md:text-6xl text-white mb-5"
           style={{ fontFamily: "'Playfair Display', serif" }}
         >
-          Ready to <em style={{ color: "#C9A96E" }}>Glow?</em>
+          Ready to <em style={{ color: "#D4517A" }}>Glow?</em>
         </h2>
         <p
           className="text-white/70 text-base md:text-lg mb-10 max-w-lg mx-auto"
@@ -860,7 +860,7 @@ function Contact() {
             className="text-4xl md:text-5xl"
             style={{ fontFamily: "'Playfair Display', serif", color: "#1A1A1A" }}
           >
-            Get in <em style={{ color: "#C9A96E" }}>Touch</em>
+            Get in <em style={{ color: "#D4517A" }}>Touch</em>
           </h2>
         </div>
 
@@ -872,14 +872,14 @@ function Contact() {
               <div className="flex items-start gap-4">
                 <div
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0 mt-0.5"
-                  style={{ border: "1px solid var(--champagne)", color: "#C9A96E" }}
+                  style={{ border: "1px solid var(--champagne)", color: "#D4517A" }}
                 >
                   <MapPin size={16} />
                 </div>
                 <div>
                   <p
                     className="text-xs tracking-[0.2em] uppercase mb-2"
-                    style={{ color: "#C9A96E", fontFamily: "'Jost', sans-serif" }}
+                    style={{ color: "#D4517A", fontFamily: "'Jost', sans-serif" }}
                   >
                     Address
                   </p>
@@ -900,20 +900,20 @@ function Contact() {
               <div className="flex items-start gap-4">
                 <div
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
-                  style={{ border: "1px solid var(--champagne)", color: "#C9A96E" }}
+                  style={{ border: "1px solid var(--champagne)", color: "#D4517A" }}
                 >
                   <Phone size={16} />
                 </div>
                 <div>
                   <p
                     className="text-xs tracking-[0.2em] uppercase mb-2"
-                    style={{ color: "#C9A96E", fontFamily: "'Jost', sans-serif" }}
+                    style={{ color: "#D4517A", fontFamily: "'Jost', sans-serif" }}
                   >
                     Phone
                   </p>
                   <a
                     href="tel:01268583818"
-                    className="text-sm hover:text-[#C9A96E] transition-colors"
+                    className="text-sm hover:text-[#D4517A] transition-colors"
                     style={{ color: "#4a3a35", fontFamily: "'Jost', sans-serif" }}
                   >
                     01268 583818
@@ -927,14 +927,14 @@ function Contact() {
               <div className="flex items-start gap-4">
                 <div
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
-                  style={{ border: "1px solid var(--champagne)", color: "#C9A96E" }}
+                  style={{ border: "1px solid var(--champagne)", color: "#D4517A" }}
                 >
                   <Clock size={16} />
                 </div>
                 <div className="flex-1">
                   <p
                     className="text-xs tracking-[0.2em] uppercase mb-3"
-                    style={{ color: "#C9A96E", fontFamily: "'Jost', sans-serif" }}
+                    style={{ color: "#D4517A", fontFamily: "'Jost', sans-serif" }}
                   >
                     Opening Hours
                   </p>
@@ -954,7 +954,7 @@ function Contact() {
                         <span>{h.day}</span>
                         <span
                           style={{
-                            color: h.time === "Closed" ? "#D4856A" : h.day === today ? "#C9A96E" : "#8a7a75",
+                            color: h.time === "Closed" ? "#D4856A" : h.day === today ? "#D4517A" : "#8a7a75",
                           }}
                         >
                           {h.time}
@@ -973,7 +973,7 @@ function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center transition-all duration-200 hover:scale-110"
-                style={{ border: "1px solid var(--blush-deep)", color: "#C9A96E" }}
+                style={{ border: "1px solid var(--blush-deep)", color: "#D4517A" }}
               >
                 <Instagram size={16} />
               </a>
@@ -982,7 +982,7 @@ function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center transition-all duration-200 hover:scale-110"
-                style={{ border: "1px solid var(--blush-deep)", color: "#C9A96E" }}
+                style={{ border: "1px solid var(--blush-deep)", color: "#D4517A" }}
               >
                 <Facebook size={16} />
               </a>
@@ -1020,7 +1020,7 @@ function Contact() {
               </h3>
               {sent ? (
                 <div className="text-center py-10">
-                  <p className="text-[#C9A96E] text-2xl mb-3" style={{ fontFamily: "'Playfair Display', serif" }}>
+                  <p className="text-[#D4517A] text-2xl mb-3" style={{ fontFamily: "'Playfair Display', serif" }}>
                     Thank you!
                   </p>
                   <p className="text-sm text-[#8a7a75]" style={{ fontFamily: "'Jost', sans-serif" }}>
@@ -1106,11 +1106,11 @@ function Footer() {
             </div>
             <div className="flex gap-3 mt-6">
               <a href="https://instagram.com/honies_essex" target="_blank" rel="noopener noreferrer"
-                className="w-9 h-9 flex items-center justify-center border border-white/10 hover:border-[#C9A96E] hover:text-[#C9A96E] transition-all">
+                className="w-9 h-9 flex items-center justify-center border border-white/10 hover:border-[#D4517A] hover:text-[#D4517A] transition-all">
                 <Instagram size={15} />
               </a>
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
-                className="w-9 h-9 flex items-center justify-center border border-white/10 hover:border-[#C9A96E] hover:text-[#C9A96E] transition-all">
+                className="w-9 h-9 flex items-center justify-center border border-white/10 hover:border-[#D4517A] hover:text-[#D4517A] transition-all">
                 <Facebook size={15} />
               </a>
             </div>
@@ -1123,7 +1123,7 @@ function Footer() {
               Services
             </p>
             {["Sunbeds", "Spray Tanning", "Luxury Nails", "Hair Services", "Facials", "Brows & Lashes", "Beauty Treatments"].map((s) => (
-              <p key={s} className="text-sm mb-2 hover:text-[#C9A96E] cursor-pointer transition-colors"
+              <p key={s} className="text-sm mb-2 hover:text-[#D4517A] cursor-pointer transition-colors"
                  style={{ fontFamily: "'Jost', sans-serif", fontWeight: 300 }}>
                 {s}
               </p>
@@ -1138,7 +1138,7 @@ function Footer() {
             </p>
             <div className="space-y-3 text-sm" style={{ fontFamily: "'Jost', sans-serif", fontWeight: 300 }}>
               <p>Ribblesdale, High Rd<br />Pitsea, Basildon SS13 3BB</p>
-              <a href="tel:01268583818" className="block hover:text-[#C9A96E] transition-colors">
+              <a href="tel:01268583818" className="block hover:text-[#D4517A] transition-colors">
                 01268 583818
               </a>
               <p className="text-xs text-white/30">@Honies_essex</p>
